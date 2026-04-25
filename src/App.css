@@ -3,6 +3,10 @@
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -127,4 +131,24 @@
   html {
     @apply font-sans;
     }
+}
+.bgimg{
+  background-image: url("./images//ps5-slim-goedkope-playstation_large\ 1.png");
+  background-position: center;
+  background-repeat: no-repeat;  
+}
+.bgimg2{
+  background-image: url("./images//attractive-woman-wearing-hat-posing-black-background\ 1.png");
+  background-position: center;
+  background-repeat: no-repeat;  
+}
+.bgimg3{
+  background-image: url("./images//Frame\ 707.png");
+  background-position: center;
+  background-repeat: no-repeat;  
+}
+.bgimg4{
+  background-image: url("./images//Frame\ 706.png");
+  background-position: center;
+  background-repeat: no-repeat;  
 }

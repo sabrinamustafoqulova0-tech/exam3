@@ -1,6 +1,67 @@
 {
-  "hello": "Hello",
-  "welcome": "Welcome",
-  "add": "Add",
-  "delete": "Delete"
+  "nav": {
+    "home": "Home",
+    "contact": "Contact",
+    "about": "About",
+    "signIn": "Sign In",
+    "search": "What are you looking for?"
+  },
+  "menu": {
+    "account": "Account",
+    "orders": "My Orders",
+    "wishlist": "Wishlist",
+    "logout": "Logout"
+  },
+  "home": {
+    "products": "Our Products",
+    "newArrival": "New Arrival",
+    "shopNow": "Shop Now",
+
+    "ps5": "Black and White version of the PS5 coming out on sale.",
+    "women": "Women’s Collections",
+    "collection": "Featured collections that give you another vibe.",
+    "speakers": "Speakers",
+    "perfume": "Perfume",
+
+    "delivery": "FREE AND FAST DELIVERY",
+    "deliveryDesc": "Free delivery for all orders over $140",
+
+    "support": "24/7 CUSTOMER SERVICE",
+    "supportDesc": "Friendly 24/7 customer support",
+
+    "money": "MONEY BACK GUARANTEE",
+    "moneyDesc": "We return money within 30 days"
+  },
+  "footer": {
+    "subscribe": "Subscribe"
+  },
+  "start": {
+  "iphone": "iPhone 14 Series",
+  "discount": "Up to 10% off Voucher",
+  "shopNow": "Shop Now"
+},
+"music": {
+  "categories": "Categories",
+  "title1": "Enhance Your",
+  "title2": "Music Experience",
+  "hours": "Hours",
+  "days": "Days",
+  "minutes": "Minutes",
+  "seconds": "Seconds",
+  "buyNow": "Buy Now!"
+},
+"zagalovok": {
+    "Today": "Today’s",
+    "flash": "Flash Sales",
+    "Add": "Add To Cart",
+    "View": "View All Products",
+    "Categories": "Categories",
+    "Browse": "Browse By Category",
+    "This": "This Month",
+    "Best": "Best Selling Products",
+    "Our": "Our Products",
+    "Explore": "Explore Our Products",
+    "Featured": "Featured",
+    "New": "New Arrival"
+  }
 }
